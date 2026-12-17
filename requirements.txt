@@ -1,0 +1,11 @@
+streamlit>=1.37
+pandas
+numpy
+requests
+joblib
+plotly
+scikit-learn==1.9.1
+tzdata
+fastapi
+uvicorn[standard]
+cachetools

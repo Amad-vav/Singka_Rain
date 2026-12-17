@@ -1,0 +1,12 @@
+{
+  "name": "singkarain-ai",
+  "private": true,
+  "scripts": {
+    "dev": "npx concurrently -n BACKEND,FRONTEND -c cyan,green \".venv\\Scripts\\python.exe -m uvicorn backend.main:app --reload --port 8000\" \"npm --prefix frontend run dev\"",
+    "build": "npm --prefix frontend run build",
+    "start": ".venv\\Scripts\\python.exe run.py"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0"
+  }
+}
