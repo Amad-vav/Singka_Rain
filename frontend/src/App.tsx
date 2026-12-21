@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Lenis from 'lenis';
-import { BeamsBackground } from './components/beams-background';
+import WavyBackground from './components/blue-meshy-background';
 import { FloatingMenu } from './components/FloatingMenu';
 import { GoogleWeatherHero } from './components/GoogleWeatherHero';
 import { HistoryInfoSection } from './components/HistoryInfoSection';
@@ -131,16 +131,9 @@ export function App() {
 
   return (
     <div className="min-h-screen relative">
-      {/* Background BeamsBackground (beams-background.tsx) diam saat di-scroll */}
-      <div className="fixed inset-0 z-0 pointer-events-none" aria-hidden="true">
-        <BeamsBackground
-          className="bg-neutral-950"
-          intensity="strong"
-          hueStart={190}
-          hueRange={70}
-          saturation={85}
-          lightness={65}
-        />
+      {/* Background WavyBackground (blue-meshy-background.tsx) diam saat di-scroll */}
+      <div className="fixed inset-0 z-0 pointer-events-none bg-[#020814]" aria-hidden="true">
+        <WavyBackground className="h-full" />
       </div>
 
       {/* Header */}
