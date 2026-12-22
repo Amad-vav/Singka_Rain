@@ -10,6 +10,7 @@ import { HourlyTimeline } from './components/HourlyTimeline';
 import { MultiDayForecast } from './components/MultiDayForecast';
 import { ParallaxHero } from './components/ParallaxHero';
 import { SimulatorSection } from './components/SimulatorSection';
+import { useGlobalTextBlockReveal } from './components/text_block';
 import { useWeatherData } from './hooks/useWeatherData';
 
 gsap.registerPlugin(ScrollTrigger);
@@ -107,6 +108,8 @@ export function App() {
       lenisRef.current = null;
     };
   }, []);
+
+  useGlobalTextBlockReveal([loading, forecast, history]);
 
   useEffect(() => {
     if (!loading && forecast) {
